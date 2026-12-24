@@ -1,0 +1,423 @@
+{
+    "2": {
+        "id01": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "201房01床"
+            }
+        },
+        "id02": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "201房02床"
+            }
+        },
+        "id03": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "201房03床"
+            }
+        },
+        "id04": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "202房04床"
+            }
+        },
+        "id05": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "202房05床"
+            }
+        },
+        "id06": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "202房06床"
+            }
+        },
+        "id07": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "203房07床",
+                "person": {
+                    "xm": "杨*芬",
+                    "nl": "64",
+                    "xbmc": "女",
+                    "zyts": 22,
+                    "zyh": "2026000022",
+                    "ryrq": "2026-12-02",
+                    "jbmc": "*",
+                    "zzysmc": "田荣林",
+                    "sjhm": "13105838889",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "207"
+                }
+            }
+        },
+        "id08": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "203房08床",
+                "person": {
+                    "xm": "朱*兴",
+                    "nl": "70",
+                    "xbmc": "女",
+                    "zyts": 27,
+                    "zyh": "2026000020",
+                    "ryrq": "2026-11-27",
+                    "jbmc": "*",
+                    "zzysmc": "田荣林",
+                    "sjhm": "13586470163",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "208"
+                }
+            }
+        },
+        "id09": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "203房09床",
+                "person": {
+                    "xm": "陈*娣",
+                    "nl": "81",
+                    "xbmc": "女",
+                    "zyts": 24,
+                    "zyh": "2026000021",
+                    "ryrq": "2026-11-30",
+                    "jbmc": "*",
+                    "zzysmc": "刘康",
+                    "sjhm": "19946257351",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "09"
+                }
+            }
+        },
+        "id10": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "205房10床",
+                "person": {
+                    "xm": "钟*奎",
+                    "nl": "76",
+                    "xbmc": "男",
+                    "zyts": 20,
+                    "zyh": "2026000025",
+                    "ryrq": "2026-12-04",
+                    "jbmc": "*",
+                    "zzysmc": "田荣林",
+                    "sjhm": "13957350217",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "210"
+                }
+            }
+        },
+        "id11": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "205房11床",
+                "person": {
+                    "xm": "沈*祥",
+                    "nl": "67",
+                    "xbmc": "男",
+                    "zyts": 41,
+                    "zyh": "2026000015",
+                    "ryrq": "2026-11-13",
+                    "jbmc": "*",
+                    "zzysmc": "田荣林",
+                    "sjhm": "13957323112",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "211"
+                }
+            }
+        },
+        "id12": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "205房12床",
+                "person": {
+                    "xm": "蒋*坤",
+                    "nl": "82",
+                    "xbmc": "男",
+                    "zyts": 41,
+                    "zyh": "2026000014",
+                    "ryrq": "2026-11-13",
+                    "jbmc": "*",
+                    "zzysmc": "田荣林",
+                    "sjhm": "15888305333",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "212"
+                }
+            }
+        },
+        "id13": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "206房13床",
+                "person": {
+                    "xm": "劳*伟",
+                    "nl": "78",
+                    "xbmc": "男",
+                    "zyts": 21,
+                    "zyh": "2026000023",
+                    "ryrq": "2026-12-03",
+                    "jbmc": "*",
+                    "zzysmc": "田荣林",
+                    "sjhm": "13761263950",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "213"
+                }
+            }
+        },
+        "id14": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "206房14床",
+                "person": {
+                    "xm": "陈*荣",
+                    "nl": "91",
+                    "xbmc": "男",
+                    "zyts": 5,
+                    "zyh": "2026000028",
+                    "ryrq": "2026-12-19",
+                    "jbmc": "*",
+                    "zzysmc": "刘康",
+                    "sjhm": "17321426869",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "214"
+                }
+            }
+        },
+        "id15": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "206房15床"
+            }
+        },
+        "id16": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "207房16床",
+                "person": {
+                    "xm": "张*泉",
+                    "nl": "76",
+                    "xbmc": "男",
+                    "zyts": 31,
+                    "zyh": "2026000017",
+                    "ryrq": "2026-11-23",
+                    "jbmc": "*",
+                    "zzysmc": "田荣林",
+                    "sjhm": "13905836637",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "16"
+                }
+            }
+        },
+        "id17": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "207房17床",
+                "person": {
+                    "xm": "胡*清",
+                    "nl": "92",
+                    "xbmc": "男",
+                    "zyts": 30,
+                    "zyh": "2026000018",
+                    "ryrq": "2026-11-24",
+                    "jbmc": "*",
+                    "zzysmc": "田荣林",
+                    "sjhm": "15905832457",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "17"
+                }
+            }
+        },
+        "id18": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "207房18床",
+                "person": {
+                    "xm": "沈*明",
+                    "nl": "60",
+                    "xbmc": "男",
+                    "zyts": 17,
+                    "zyh": "2026000027",
+                    "ryrq": "2026-12-07",
+                    "jbmc": "*",
+                    "zzysmc": "田荣林",
+                    "sjhm": "15857388789",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "218"
+                }
+            }
+        },
+        "id19": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "208房19床",
+                "person": {
+                    "xm": "金*花",
+                    "nl": "77",
+                    "xbmc": "女",
+                    "zyts": 3,
+                    "zyh": "2026000030",
+                    "ryrq": "2026-12-21",
+                    "jbmc": "*",
+                    "zzysmc": "田荣林",
+                    "sjhm": "16657203413",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "219"
+                }
+            }
+        },
+        "id20": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "208房20床",
+                "person": {
+                    "xm": "章*根",
+                    "nl": "76",
+                    "xbmc": "女",
+                    "zyts": 1,
+                    "zyh": "2026000031",
+                    "ryrq": "2026-12-24",
+                    "jbmc": "*",
+                    "zzysmc": "田荣林",
+                    "sjhm": "13758095787",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "220"
+                }
+            }
+        },
+        "id21": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "208房21床",
+                "person": {
+                    "xm": "裘*花",
+                    "nl": "85",
+                    "xbmc": "女",
+                    "zyts": 4,
+                    "zyh": "2026000029",
+                    "ryrq": "2026-12-20",
+                    "jbmc": "*",
+                    "zzysmc": "刘康",
+                    "sjhm": "13600559261",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "221"
+                }
+            }
+        },
+        "id22": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "209房22床"
+            }
+        },
+        "id23": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "209房23床"
+            }
+        },
+        "id24": {
+            "exists": true,
+            "is_admitted": true,
+            "is_medical": true,
+            "data": {
+                "ch": "209房24床",
+                "person": {
+                    "xm": "钱*荣",
+                    "nl": "79",
+                    "xbmc": "男",
+                    "zyts": 20,
+                    "zyh": "2026000024",
+                    "ryrq": "2026-12-04",
+                    "jbmc": "*",
+                    "zzysmc": "刘康",
+                    "sjhm": "13605835635",
+                    "hljbmc": "Ⅱ级护理",
+                    "cwh": "224"
+                }
+            }
+        },
+        "id25": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "210房25床"
+            }
+        },
+        "id26": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "210房26床"
+            }
+        },
+        "id27": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "210房27床"
+            }
+        },
+        "id28": {
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "211房28床"
+            }
+        }
+    }
+}

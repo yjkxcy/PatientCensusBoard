@@ -1,79 +1,91 @@
 <script setup lang="ts">
-import Bed  from './components/Bed.vue';
-import { onMounted, reactive, ref, computed, onUnmounted } from "vue";
+import Floor from './components/Floor.vue';
+import { useFullscreen } from '@/hooks/useFullScreen'
+import useServerTime  from '@/hooks/useServerTime'
 
-// const data = {
-//   exists: true,
-//   is_medical: true,
-//   is_admitted: true,
-//   data: {"xm": "王五", "ch":"206房22床", "nl": "88", "zyts": "30",
-//          "xb":"男", "lxdh":"13800000001", "rzsj":"2026-10-08", "zyh":"202300001", "zzysmc":"李四", "jbmc":"帕金森", 
-//   }
-// }
+const { toggleFullscreen } = useFullscreen()
+const { serverTime } = useServerTime()
 
 
-const data = {
-  exists: true,
-  is_medical: false,
-  is_admitted: true,
-  data: {"ch":"501房01床", "xm":"王五", "nl":"78", "xb":"男", "ywwt":"是", "yxwc":"否",
-         "lxdh":"13800000000", "rzsj":"2026-10-20", "ysjj1":"糖餐", "ysjj2":"糖餐"}
-}
-
-const floor_data = {
-  id0: data,
-  id1: data,
-  id2: data,
-  id3: data,
-  id4: data,
-  id5: data,
-  id6: data,
-  id7: data,
-  id8: data,
-  id9: data,
-  id10: data,
-  id11: data,
-  id12: data,
-  id13: data,
-  id14: data,
-  id15: data,
-  id16: data,
-  id17: data,
-  id18: data,
-  id19: data
-  
-}
-// 计算对象长度，用于设置网格大小
-const grid_count = computed(()=>{return Object.keys(floor_data).length})
 </script>
 
 <template>
-  <div class="floor-card" :class="`grid-${grid_count}`" >
-    <!-- <Bed v-for="(data, id) in floor_data" :key=id :data="data"></Bed> -->
-     <Bed v-for="(data, id) in floor_data" :key=id v-bind="data"></Bed>
-   </div>
+  <div class="navigation">
+    <div class="logo">
+      <button type="button" @click="toggleFullscreen">
+        <img src="@/assets/images/公司LOGO.png" alt="企业LOGO">
+      </button>
+    </div>
+    <div class="title">
+      <h1>信息一览表</h1>
+    </div>
+    <div class="nowtime">
+      <h3>{{ serverTime }}</h3>
+      <!-- <h3 id="time-display">{{ serverTime }}</h3> -->
+    </div>
+  </div>
+  <div class="content">
+    <Floor></Floor>
+  </div>
 </template>
 
 <style scoped>
-.floor-card {
-  display: grid;
-  gap: 5px;
-  padding: 0px 10px 10px;
+/* 全局重置与基础样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Arial, sans-serif;
 }
 
-.grid-16 {
-    grid-template-columns: repeat(4, 1fr); /*控制水平方向个数*/
+/* 布局容器 */
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 99%;
+  /* max-width: 1800px; */
+  margin: 0 auto;
+  padding: 0 60px;
+  background-color: #1a2b3c;
+  color: white;
+
 }
 
-.grid-20 {
-    grid-template-columns: repeat(5, 1fr); /*控制水平方向个数*/
+.logo button {
+  background-color: #1a2b3c;
+  all: unset;
+  /* 在某些浏览器中不支持，但可以作为重置的开始 */
+  margin: 0;
+  /* 重置外边距 */
+  padding: 0;
+  /* 重置内边距 */
+  border: none;
+  /* 移除边框 */
+  background: none;
+  /* 移除背景 */
+  outline: none;
+  /* 移除轮廓 */
+  box-shadow: none;
+  /* 移除阴影 */
 }
 
-.grid-24 {
-    grid-template-columns: repeat(6, 1fr); /*控制水平方向个数*/
+.logo img {
+  height: 60px;
+  width: auto;
+  transition: opacity 0.3s;
 }
 
-.grid-28 {
-    grid-template-columns: repeat(7, 1fr); /*控制水平方向个数*/
+.logo img:hover {
+  opacity: 0.9;
+}
+
+.title h1 {
+  font-size: 60px;
+  /* line-height: 1.2; */
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 40px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
 }
 </style>
