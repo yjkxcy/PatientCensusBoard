@@ -1,14 +1,25 @@
 <script setup lang="ts">
 import Bed  from './Bed.vue';
-import { onMounted, reactive, ref, computed, onUnmounted } from "vue";
-import useFloorData from "@/hooks/useFloorData"
+import {computed} from "vue";
+import useFloorData from "@/hooks/useFloorData.ts"
+import {useRoute} from "vue-router"
 
-const {floordata} = useFloorData()
 
-console.log(floordata)
+
+// 获取地址栏传入的参数
+const route = useRoute()
+// console.log(route.query.fnum)
+// 转换为字符串类型
+const fnum = computed(() => {
+  const q = route.query.fnum
+  return (Array.isArray(q) ? q[0] : q) || '2'   // 默认 2 楼
+})
+const {floordata, length} = useFloorData(fnum)
+// console.log(floordata)
 
 // 计算对象长度，用于设置网格大小
-const grid_count = computed(()=>{return Object.keys(floordata).length})
+// const grid_count = computed(()=>{return Object.keys(floordata).length})
+const grid_count = length
 </script>
 
 <template>

@@ -25,7 +25,8 @@ const { serverTime } = useServerTime()
     </div>
   </div>
   <div class="content">
-    <Floor></Floor>
+    <!-- <Floor></Floor> -->
+     <RouterView></RouterView>
   </div>
 </template>
 

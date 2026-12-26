@@ -1,9 +1,5 @@
 <script setup lang="ts">
-import type { st } from 'vue-router/dist/index-IHOZ_27k.js';
-import type { b } from 'vue-router/dist/options-E-rUFAg6.mjs';
-
 // 人员数据
-
 type PersonData = {
   xm: string   // 姓名
   nl: string   // 年龄
@@ -27,7 +23,6 @@ type BedData = {
   person?: PersonData
 }
 
-
 const props = defineProps<{
   exists: boolean
   is_medical: boolean
@@ -46,7 +41,7 @@ const props = defineProps<{
           <h4>
             姓名:&nbsp;{{ data?.person?.xm }}
             <span></span>
-            <span class="circle"></span>
+            <span class="circle" :class="`color-${data?.person?.hljbmc[0]}`"></span>
           </h4>
           <p>
             年龄:<span>{{ data?.person?.nl }}</span>
@@ -132,7 +127,20 @@ const props = defineProps<{
   /* 设置高度 */
   border-radius: 35%;
   /* 创建圆形 */
-  background-color: rgba(0, 255, 0, 0.3);
+  /* background-color: rgba(0, 255, 0, 0.3); */
+}
+
+/* 护理级别颜色 */
+.person-card h4 .color-Ⅰ {
+    background-color: rgba(255, 0, 0, 0.6); 
+} 
+
+.person-card h4 .color-Ⅱ {
+    background-color: rgba(255, 255, 0, 0.6); 
+} 
+
+.person-card h4 .color-Ⅲ {
+    background-color: rgba(0, 128, 0, 0.6); 
 }
 
 .person-card p {
@@ -146,4 +154,6 @@ const props = defineProps<{
   color: #1a2b3c;
   font-weight: bold;
 }
+
+
 </style>
