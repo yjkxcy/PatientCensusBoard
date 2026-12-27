@@ -24,6 +24,7 @@ type BedData = {
 }
 
 const props = defineProps<{
+  id: string
   exists: boolean
   is_medical: boolean
   is_admitted: boolean

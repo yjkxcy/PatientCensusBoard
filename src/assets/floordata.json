@@ -1,6 +1,7 @@
 {
-    "2": {
-        "id01": {
+    "2": [
+        {
+            "id": "bed01",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -8,7 +9,8 @@
                 "ch": "201房01床"
             }
         },
-        "id02": {
+        {
+            "id": "bed02",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -16,7 +18,8 @@
                 "ch": "201房02床"
             }
         },
-        "id03": {
+        {
+            "id": "bed03",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -24,7 +27,8 @@
                 "ch": "201房03床"
             }
         },
-        "id04": {
+        {
+            "id": "bed04",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -32,7 +36,8 @@
                 "ch": "202房04床"
             }
         },
-        "id05": {
+        {
+            "id": "bed05",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -40,7 +45,8 @@
                 "ch": "202房05床"
             }
         },
-        "id06": {
+        {
+            "id": "bed06",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -48,7 +54,8 @@
                 "ch": "202房06床"
             }
         },
-        "id07": {
+        {
+            "id": "bed07",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -69,7 +76,8 @@
                 }
             }
         },
-        "id08": {
+        {
+            "id": "bed08",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -90,7 +98,8 @@
                 }
             }
         },
-        "id09": {
+        {
+            "id": "bed09",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -111,7 +120,8 @@
                 }
             }
         },
-        "id10": {
+        {
+            "id": "bed10",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -132,7 +142,8 @@
                 }
             }
         },
-        "id11": {
+        {
+            "id": "bed11",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -153,7 +164,8 @@
                 }
             }
         },
-        "id12": {
+        {
+            "id": "bed12",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -174,7 +186,8 @@
                 }
             }
         },
-        "id13": {
+        {
+            "id": "bed13",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -195,7 +208,8 @@
                 }
             }
         },
-        "id14": {
+        {
+            "id": "bed14",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -216,7 +230,8 @@
                 }
             }
         },
-        "id15": {
+        {
+            "id": "bed15",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -224,7 +239,8 @@
                 "ch": "206房15床"
             }
         },
-        "id16": {
+        {
+            "id": "bed16",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -245,7 +261,8 @@
                 }
             }
         },
-        "id17": {
+        {
+            "id": "bed17",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -266,7 +283,8 @@
                 }
             }
         },
-        "id18": {
+        {
+            "id": "bed18",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -287,7 +305,8 @@
                 }
             }
         },
-        "id19": {
+        {
+            "id": "bed19",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -308,7 +327,8 @@
                 }
             }
         },
-        "id20": {
+        {
+            "id": "bed20",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -329,7 +349,8 @@
                 }
             }
         },
-        "id21": {
+        {
+            "id": "bed21",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -350,7 +371,8 @@
                 }
             }
         },
-        "id22": {
+        {
+            "id": "bed22",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -358,7 +380,8 @@
                 "ch": "209房22床"
             }
         },
-        "id23": {
+        {
+            "id": "bed23",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -366,7 +389,8 @@
                 "ch": "209房23床"
             }
         },
-        "id24": {
+        {
+            "id": "bed24",
             "exists": true,
             "is_admitted": true,
             "is_medical": true,
@@ -387,7 +411,8 @@
                 }
             }
         },
-        "id25": {
+        {
+            "id": "bed25",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -395,7 +420,8 @@
                 "ch": "210房25床"
             }
         },
-        "id26": {
+        {
+            "id": "bed26",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -403,7 +429,8 @@
                 "ch": "210房26床"
             }
         },
-        "id27": {
+        {
+            "id": "bed27",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -411,7 +438,8 @@
                 "ch": "210房27床"
             }
         },
-        "id28": {
+        {
+            "id": "bed28",
             "exists": true,
             "is_admitted": false,
             "is_medical": true,
@@ -419,5 +447,5 @@
                 "ch": "211房28床"
             }
         }
-    }
+    ]
 }

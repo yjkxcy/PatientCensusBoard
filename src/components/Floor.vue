@@ -25,7 +25,7 @@ const grid_count = length
 <template>
   <div class="floor-card" :class="`grid-${grid_count}`" >
     <!-- <Bed v-for="(data, id) in floor_data" :key=id :data="data"></Bed> -->
-     <Bed v-for="(data, id) in floordata" :key=id v-bind="data"></Bed>
+     <Bed v-for="(data) in floordata" :key=data.id v-bind="data"></Bed>
    </div>
 </template>
 
