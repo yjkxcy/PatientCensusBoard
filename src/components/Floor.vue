@@ -15,7 +15,7 @@ const fnum = computed(() => {
   return (Array.isArray(q) ? q[0] : q) || '2'   // 默认 2 楼
 })
 const {floordata, length} = useFloorData(fnum)
-// console.log(floordata)
+console.log(floordata)
 
 // 计算对象长度，用于设置网格大小
 // const grid_count = computed(()=>{return Object.keys(floordata).length})

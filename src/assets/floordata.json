@@ -446,6 +446,93 @@
             "data": {
                 "ch": "211房28床"
             }
+        },
+        {
+            "id": "bed29",
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "211房29床"
+            }
+        },
+        {
+            "id": "bed30",
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "211房30床"
+            }
+        },
+        {
+            "id": "bed31",
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "212房31床"
+            }
+        },
+        {
+            "id": "bed32",
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "212房32床"
+            }
+        },
+        {
+            "id": "bed33",
+            "exists": true,
+            "is_admitted": false,
+            "is_medical": true,
+            "data": {
+                "ch": "212房33床"
+            }
+        },
+        {
+            "id": "bed34",
+            "exists": false,
+            "is_admitted": false,
+            "is_medical": false
+        },
+        {
+            "id": "bed35",
+            "exists": false,
+            "is_admitted": false,
+            "is_medical": false
+        },
+        {
+            "id": "bed36",
+            "exists": false,
+            "is_admitted": false,
+            "is_medical": false
+        },
+        {
+            "id": "bed37",
+            "exists": false,
+            "is_admitted": false,
+            "is_medical": false
+        },
+        {
+            "id": "bed38",
+            "exists": false,
+            "is_admitted": false,
+            "is_medical": false
+        },
+        {
+            "id": "bed39",
+            "exists": false,
+            "is_admitted": false,
+            "is_medical": false
+        },
+        {
+            "id": "bed40",
+            "exists": false,
+            "is_admitted": false,
+            "is_medical": false
         }
     ]
 }

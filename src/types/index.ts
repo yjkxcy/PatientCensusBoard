@@ -4,10 +4,16 @@ export type PersonData = {
   ywwt?: string; yxwc?: string; ysjj1?: string; ysjj2?: string
 }
 export type BedData = { ch: string; person?: PersonData }
+
 export type BedSlot = {
-  exists: boolean; is_admitted: boolean; is_medical: boolean; data?: BedData
+  id: string;
+  exists: boolean; 
+  is_admitted: boolean; 
+  is_medical: boolean; 
+  data?: BedData
 }
-type FloorTable = Record<string, Record<string, BedSlot>>
+
+export type FloorData = Record<string, BedSlot>
 
 // 关键：把 JSON 赋给带 string 索引签名的类型，而不是直接索引 floor2data
 // const raw = shallowRef<FloorTable>(floor2data)
