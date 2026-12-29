@@ -9,9 +9,33 @@ import {
 import axios from 'axios'
 import type { FloorData, BedSlot } from '@/types'
 
-const PAGE_SIZE = 20
+
 const INTERVAL_MS = 60_000   // 1 分钟
 const API_BASE = 'http://localhost:3000'      // Vite 代理到 http://localhost:3000
+
+const DIVISORS = [16, 20, 24, 28] as const;
+type Divisor = (typeof DIVISORS)[number]; // 16 | 20 | 24 | 28
+
+/**
+ * 返回 16、20、24、28 中唯一能整除 n 的除数。
+ * 前提：n 必须是整数，且恰好只有一个除数能整除它；否则抛出错误。
+ */
+function uniqueDivisor(n: number): Divisor {
+  if (!Number.isInteger(n)) {
+    throw new TypeError("n 必须是整数");
+  }
+
+  const matches: Divisor[] = DIVISORS.filter((d) => n % d === 0);
+  const [only] = matches;
+  if (matches.length !== 1 || only === undefined) {
+    throw new Error(`${n} 的匹配除数为 [${matches}]，不满足「恰好一个」的前提`);
+  }
+  return only;
+}
+
+
+
+
 
 export default function useFloorData(fnum?: MaybeRefOrGetter<string>) {
   const floordata = shallowRef<FloorData>({})
@@ -46,10 +70,10 @@ export default function useFloorData(fnum?: MaybeRefOrGetter<string>) {
         return
       }
       if (start >= list.length) start = 0      // 到末尾先回到第一条，避免整除时空页
-
-      const page = list.slice(start, start + PAGE_SIZE)
+      const pageSize = uniqueDivisor(list.length)  // 用总数决定每页条数，且只算一次
+      const page = list.slice(start, start +  pageSize)
       floordata.value = Object.fromEntries(page.map(b => [b.id, b]))
-      start += PAGE_SIZE
+      start += pageSize
       error.value = null
     } catch (e) {
       if (!axios.isCancel(e)) {
